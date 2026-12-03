@@ -1,5 +1,11 @@
 # v9.1.0 (Tue Jul 28 2026)
 
+## 9.5.0
+
+### Features
+
+- 8dcca2e: **tree**: add `dense` and `reorderable` inputs to `TreeComponent`
+
 ## 9.4.0
 
 ### Features
